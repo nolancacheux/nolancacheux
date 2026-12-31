@@ -2,7 +2,7 @@
 
 # Nolan Cacheux
 
-**AI/ML Engineer • Enterprise Agents, RAG & MLOps**
+**AI Engineer | Production AI Agents, RAG, MLOps, Data & Cloud**
 
 I build production-ready AI systems: enterprise agents, governed RAG, ML pipelines, and cloud-native MLOps platforms.
 
@@ -26,12 +26,19 @@ I build production-ready AI systems: enterprise agents, governed RAG, ML pipelin
 
 ## Featured work
 
-| Area | Project | Why it matters |
+| Area | Project | What it does |
 |:--|:--|:--|
-| **Enterprise Agents & RAG** | [**RAG Equity Research Agent**](https://github.com/nolancacheux/Rag-Equity-Research-Agent) | Multi-agent equity research system with LangGraph orchestration, hybrid RAG over SEC filings, semantic reranking, Azure deployment, and Telegram bot interface. |
-| **MLOps & Computer Vision** | [**AI Product Photo Detector**](https://github.com/nolancacheux/AI-Product-Photo-Detector) | Production-ready image-classification pipeline with EfficientNet-B0, FastAPI inference, MLflow, Vertex AI Pipelines, DVC, drift monitoring, and CI/CD. |
-| **Applied NLP** | [**AI Video Comment Analyzer**](https://github.com/nolancacheux/AI-Video-Comment-Analyzer) | Full-stack ML app with BERT sentiment classification, BERTopic clustering, local LLM summaries, Next.js, FastAPI, and Pytest. |
-| **Hackathon / Fine-tuning** | [**Mistral AI Worldwide Hackathon — Ecotopia**](https://github.com/nolancacheux/ecotopia) | Selected from 7,000+ applicants; fine-tuned 4 SLMs with QLoRA and built an interactive political simulation with structured LLM outputs. |
+| Agent Platform | [**Agentic Data Platform - Decathlon Belgium**](https://nolancacheux.com/work/agentic-data-platform) | One platform for the AI agents of Decathlon Belgium: 10+ agents across 8 business domains, answering data questions with Databricks, Genie and document search. I lead it as Lead AI Engineer. |
+| Enterprise Agent | [**DAISI - Supplier and Finance AI Assistant**](https://nolancacheux.com/work/daisi-ai-assistant) | Production Google Chat enterprise agent for supplier and finance workflows. Led from client discovery through Workday Finance integration, A2A-ready interface design, evaluation, security, deployment, and adoption. Designed for a 10,000-user target population and validated with a 2,000 concurrent-user load test. |
+| Mobile App | [**WFFA App and Platform - World Freestyle Football Association**](https://nolancacheux.com/work/wffa-platform) | The official WFFA app for iOS and Android and the platform behind it: World Ranking, events, membership, competition control and live judging. I designed and built it, and I run it in production. |
+| Enterprise Agent | [**OpsBot - Operational AI Assistant**](https://nolancacheux.com/work/opsbot-operational-ai-assistant) | Operational AI assistant for maintenance, safety, and compliance questions in Google Chat. Built with governed-source RAG, Gemini, Vertex AI RAG Engine, Cloud Run, Cloud SQL, MLflow, Terraform, safe fallback, and evaluation traces. ROI hypothesis: 85% first-line resolution target, 14,500+ hours/year reallocated, ~€540k productivity reallocation. |
+| MLOps | [**Belgium Sports Sales Forecast**](https://nolancacheux.com/work/belgium-sports-sales-forecast) | Production ML pipeline replacing manual forecasts across eight sales KPIs and 64 sports categories, combining model benchmarking, feature engineering, distributed processing, MLflow, CI/CD, and automated delivery. |
+| Fine-Tuning | [**Ecotopia - Fine-Tuned Political Simulation**](https://nolancacheux.com/work/ecotopia) | 48-hour team prototype built for the Mistral AI Worldwide Hackathon after selection among 7,000+ applicants. Fine-tuned four Mistral models with QLoRA, built structured evaluations, and helped integrate them into an interactive political simulation. [Code](https://github.com/nolancacheux/ecotopia) |
+| GenAI | [**RAG Equity Research Agent**](https://nolancacheux.com/work/rag-equity-research-agent) | Deployed personal research prototype combining LangGraph orchestration, hybrid RAG over SEC filings, market data, and a conversational agent delivered through a messaging channel on Azure Container Apps. Designed to support analyst workflows with cited evidence, not replace human financial judgment. [Code](https://github.com/nolancacheux/Rag-Equity-Research-Agent) |
+| MLOps | [**AI Product Photo Detector**](https://nolancacheux.com/work/ai-product-photo-detector) | End-to-end personal MLOps project for AI-generated image detection with EfficientNet-B0 and Grad-CAM. Built training, FastAPI serving, MLflow registry, DVC versioning, drift monitoring, Terraform, CI/CD, and documented the limits of the CIFAKE training distribution. [Code](https://github.com/nolancacheux/AI-Product-Photo-Detector) |
+| NLP | [**AI Video Comment Analyzer**](https://nolancacheux.com/work/ai-video-comment-analyzer) | Full-stack NLP prototype turning YouTube comments into sentiment, topic, and evidence-backed summaries. Built the BERT and BERTopic pipeline, local Ollama summaries, FastAPI backend, Next.js interface, and live SSE progress. [Code](https://github.com/nolancacheux/AI-Video-Comment-Analyzer) |
+| Visualization | [**AI Visualizer - Neural Network Explorer**](https://nolancacheux.com/work/ai-visualizer) | Interactive educational web application for exploring neural network architectures from perceptrons to transformers. Built the 3D renderer, architecture editor, mathematical explanations, and live TensorFlow code generation. [Code](https://github.com/nolancacheux/AI-Visualizer-Neural-Network-Architecture) |
+| Browser Engineering | [**Chess Assistant**](https://nolancacheux.com/work/chess-ai-assistant) | Chrome extension that reads the board on screen, runs Stockfish in a Web Worker and shows the best move, the advantage and a rating for each move, to analyse games and train. TypeScript, Manifest V3. [Code](https://github.com/nolancacheux/AI-Chess-Assistant) |
 
 <div align="center">
   <a href="https://nolancacheux.com/work">
@@ -45,17 +52,19 @@ I build production-ready AI systems: enterprise agents, governed RAG, ML pipelin
 
 | Category | Tools |
 |:--|:--|
-| **AI/ML Engineering** | LangChain, LangGraph, HuggingFace, RAG, Vector Databases (Vertex AI, FAISS, Chroma DB, Qdrant, Pinecone, Weaviate), Finetuning, Python, PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Prophet, Forecast, BERTopic, Pandas, NumPy, MLOps, MLflow, W&B |
-| **Cloud Platforms** | GCP (Cloud Run, Cloud SQL, Cloud Storage, Cloud Scheduler, IAM, VPC networks, Vertex AI), AWS (Airflow/MWAA, EKS, S3, ECR, SageMaker, Bedrock), Azure (Container Apps, Azure OpenAI, App Service, Storage, Key Vault) |
-| **Big Data & Data Engineering** | Apache Spark / PySpark, Databricks, Delta Lake, SQL, PostgreSQL, MongoDB, Redis, Neo4j, Cassandra |
-| **Infrastructure & DevOps** | FastAPI, Pydantic, Docker, Terraform, GitHub Actions (CI/CD), SonarCloud |
-| **Teamwork** | Git, GitHub, Jira, Confluence, Agile/Scrum |
+| **AI engineering** | Python, Google ADK, LangGraph, LangChain, Gemini, Vertex AI, Hugging Face, Qdrant, Pinecone, Weaviate |
+| **Machine learning** | PyTorch, TensorFlow, scikit-learn, MLflow, Weights & Biases, Pandas, NumPy, Prophet, XGBoost, LightGBM |
+| **Data** | Databricks, Apache Spark, Airflow, dbt, SQL, BigQuery, PostgreSQL, MongoDB, Redis |
+| **Cloud & DevOps** | Google Cloud, AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions, SonarCloud, Wiz |
+| **Product** | FastAPI, React, Next.js, TypeScript, Expo, Supabase, Stripe, Cloudflare |
+| **Teamwork** | Git, GitHub, GitLab, Jira, Confluence, Atlassian |
+| **Methods** | Retrieval-augmented generation (RAG), Agent evaluation and LLM-as-a-judge, Guardrails and prompt-injection testing, Observability and tracing, Agent2Agent (A2A) and MCP, Fine-tuning (QLoRA), Time series forecasting, MLOps and CI/CD, Load testing and caching, Data protection (GDPR), Agile delivery |
 
 ---
 
 ## Beyond code
 
-Professional freestyle football athlete and association president since 2019: **Junior World Champion**, **Top 5 Europe**, **Top 15 World**, **35M+ views**, and **300+ performances** for clubs, brands, and media.
+Professional freestyle football athlete and president of the Nolan-Free association since 2019: **European Vice-Champion 2026**, **Junior World Champion 2019**, **2x Vice-Champion of France**, **Top 15 World**, **35M+ views**, and **300+ performances** for clubs, brands, and media.
 
 ---
 
